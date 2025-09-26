@@ -7,3 +7,18 @@ The maximum expected time after which a fishing spot will move in seconds. After
 
 ### Min move time
 The minimum expected time after which a fishing spot will move in seconds. After this time the timer will turn yellow.
+
+### Examples
+[Data from wiki](https://oldschool.runescape.wiki/w/Fishing_spots)
+
+#### Default, applies to most fishing spots
+- Max move time = 300s
+- Min move time = 150s
+
+#### Sacred/Infernal eels
+- Max move time = 180s
+- Min move time = 60s
+
+#### Anglerfish
+- Max move time = 500s
+- Min move time = 5s
